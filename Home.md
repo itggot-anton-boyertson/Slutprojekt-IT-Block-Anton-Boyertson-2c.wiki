@@ -1,6 +1,8 @@
 # Slutprojekt IT-Block Anton Boyertson 2c
 ***
+"Home" är min personliga sida där jag har alla mina anteckningar och saker jag vill/behöver skriva ner men inte ska skriva i uppgiften.
 
+***
 ######_Användbara sidor:_
 * http://uifaces.com/
 * http://uinames.com/
