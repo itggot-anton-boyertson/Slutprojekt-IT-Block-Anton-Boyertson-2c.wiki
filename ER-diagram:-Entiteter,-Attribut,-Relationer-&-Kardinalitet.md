@@ -1,0 +1,1 @@
+# ER-diagram: Entiteter, Attribut, Relationer & Kardinalitet
