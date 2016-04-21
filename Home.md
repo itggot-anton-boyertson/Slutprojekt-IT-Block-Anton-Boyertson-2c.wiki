@@ -6,6 +6,7 @@
 ######_Användbara sidor:_
 * http://uifaces.com/
 * http://uinames.com/
+* http://paletton.com/
 
 ***
 
