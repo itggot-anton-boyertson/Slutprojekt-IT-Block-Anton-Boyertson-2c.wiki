@@ -7,6 +7,7 @@
 * http://uifaces.com/
 * http://uinames.com/
 * http://paletton.com/
+* https://www.flickr.com/
 
 ***
 
